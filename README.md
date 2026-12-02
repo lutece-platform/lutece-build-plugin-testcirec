@@ -15,3 +15,4 @@ Test avec jdk21 pour Sonar
 Test reposilite
 Test reposilite2
 test without allure
+Test reposilite
